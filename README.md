@@ -3,7 +3,7 @@
 ## Author
 - **Name:** Sleepy Hallow
 - **GitHub:** [@sleepyhallow254](https://github.com/sleepyhallow254)
-- **Date:** May 6, 2026
+- **Date:** april 29, 2026
 
 ## Project Description
 Community Hub is a full-stack Express.js backend application that provides a RESTful API for a community-driven platform. Users can register, authenticate, create and manage posts, comment on posts, and interact with other community members. The application features JWT-based authentication, role-based access control (user/admin), and comprehensive error handling. This project demonstrates best practices in building scalable Node.js applications with MongoDB.

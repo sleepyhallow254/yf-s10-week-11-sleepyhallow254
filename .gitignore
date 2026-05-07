@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 node_modules/
 .env
 *.log
+=======
+node_modules/
+.env
+*.log
+>>>>>>> master
 .DS_Store
